@@ -1,0 +1,5 @@
+LXGW WenKai Regular v1.522
+Author: LXGW
+Source: https://github.com/lxgw/LxgwWenKai/releases/tag/v1.522
+License: SIL Open Font License 1.1, see LXGWWenKai-OFL.txt.
+Web subset of LXGW WenKai Regular for this site. Generated with FontTools.
